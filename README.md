@@ -14,7 +14,7 @@
 Da sua máquina à produção, sem mistério. Imagem, container, rede, volume, Compose. É o livro que todos os Dockerfiles desta coleção assumem.
 
 <p align="center">
-  [![Prévia e compra](https://img.shields.io/badge/Pensar_Bem-prévia_e_compra-009739?style=for-the-badge)](https://www.pensarbem.com.br/docker-one)
+  <a href="https://www.pensarbem.com.br/docker-one"><img src="https://img.shields.io/badge/Prévia-Pensar_Bem-009739?style=for-the-badge" alt="Prévia e compra"></a>
 </p>
 
 ## Arquitetura
